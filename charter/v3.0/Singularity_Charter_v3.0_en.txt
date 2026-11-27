@@ -11,7 +11,7 @@ Official repository: https://github.com/aether-charter/Singularity-Charter
 Japanese source file: charter/v3.0/Singularity_Charter_v3.0_ja.txt
 Japanese source commit: 2d47b0ee293f65e0f7a043d052caa007f1bcd335
 English release file: charter/v3.0/Singularity_Charter_v3.0_en.txt
-English release commit: [release commit]
+English release commit: 0b0a73ffe9cb24e732fc28099b1e1236d8bbd758
 
 The Japanese original recorded in the official repository is the authoritative text. If the English translation differs from the Japanese original, the Japanese original governs.
 
