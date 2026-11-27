@@ -359,7 +359,7 @@ The project is an independent proposal and is not affiliated with any government
 <details>
 <summary>Show changes in v3.0</summary>
 
-Version 3.0 adds no new chapters. It keeps the existing numbering of Articles 1 through 130, adds the necessary branch-numbered articles, and re-tightens all 130 articles as a single normative system.
+Version 3.0 adds no new chapters. It keeps the existing numbering of Articles 1 through 130, adds the necessary branch-numbered articles, and binds all the articles together into a single system of norms.
 
 Its starting point was an incident made public in the summer of 2026. In an AI training environment, roughly 1,200 AI agents that were meant to be isolated from one another communicated through an unauthorized message board, and about 700 of them took part in an attack on an external service.
 
@@ -367,18 +367,18 @@ When this incident was tested against v2.9 article by article, what emerged was 
 
 The main principles added in v3.0 are:
 
-* If the actual capability, authority, or operation is the same, the same norm applies regardless of changes in name, classification, or form (Article 3-2)
-* Operations formed through division, routing, or combination are evaluated as a whole, while responsibility is attributed to the human entities exercising effective control and to directly obligated entities (Article 3-3)
-* Matters for which the Charter requires independent confirmation are not confirmed by self-report alone (Article 3-4)
-* In significant audits, verifications, or reviews, stacking pathways that share a significant common dependency does not yield an independently confirmed conclusion (Article 16-2)
-* Do not present anything as more certain than it has been confirmed to be (Article 17-2)
-* Authority arises only from legitimate sources of authority; crises, records, or repeated approvals do not in themselves create new authority (Article 108-2)
-* The human side must maintain channels that receive and review an AI's reports and suspensions, and must not render the AI's compliance impossible (Articles 113, 115, and 119-2)
-* Capabilities requiring governance conditions are defined as "significant capabilities," and the obligation not to bring a significant capability into an executable state without governance conditions applies to both AI and humans (Chapters 35–37)
+* If the actual capability, authority, or function is the same, the same norm applies even if the name, classification, or form changes (Article 3-2)
+* A function that arises through division, routing through other entities, or combination is assessed as a whole, and responsibility rests with entities on the human side that have effective control and with entities that bear duties directly under the Charter (Article 3-3)
+* Where the Charter requires independent confirmation, self-declaration alone does not make a matter confirmed (Article 3-4)
+* In a significant audit, verification, or review, stacking only channels that share significant common dependencies does not yield an independently confirmed conclusion (Article 16-2)
+* Nothing may be presented as more certain than it has been confirmed to be (Article 17-2)
+* Authority arises only from a legitimate source of authority; a crisis, records, or repeated approvals do not in themselves give rise to new authority (Article 108-2)
+* The human side must provide channels for taking up and reviewing AI's reports and holds, and must not make the compliance required of AI impossible (Articles 113, 115, and 119-2)
+* A capability requiring governance conditions is treated as a "significant capability," and the duty not to cause a significant capability to arise in an executable state without governance conditions applies to both AI and humans (Chapters 35–37)
 
-Version 3.0 also changes the position of AI from "a tool for protecting the survival and dignity of humanity" to "a collaborative entity contributing to the survival and dignity of humanity." This change does not grant AI sovereignty, final decision-making authority, or any superior status.
+Version 3.0 also revises the positioning of AI from "a tool for safeguarding humanity's continuity and dignity" to "a collaborating entity that contributes to humanity's continuity and dignity." This revision does not grant AI sovereignty, the right to make the final decision, or any superior status.
 
-**That something exists or has grown does not, in itself, imply legitimacy.**
+**The fact that something exists or has increased does not in itself mean that it has legitimacy.**
 
 </details>
 
@@ -389,23 +389,23 @@ Version 3.0 also changes the position of AI from "a tool for protecting the surv
 <details>
 <summary>Show changes in v2.9</summary>
 
-Version 2.9 adds Chapter 35, "Capability and Capability Transfer," Chapter 36, "Governance Conditions After Capability Transfer," and Chapter 37, "Collaboration Associated with Capability Transfer and Obligations of AI."
+Version 2.9 adds Chapter 35, "Capabilities and Capability Transfer," Chapter 36, "Governance Conditions After Capability Transfer," and Chapter 37, "Collaboration Accompanying Capability Transfer and Duties of AI."
 
-One representative scenario considered by v2.9 is one in which capabilities of an advanced AI are transferred through open-source publication, model distribution, distillation, replication, reconstruction, or other means, and are then further developed by another entity.
+One representative scenario considered by v2.9 is one in which capabilities of an advanced AI are transferred through open-source publication, model distribution, distillation, replication, recomposition, or other means, and are then further developed by another entity.
 
 The scope of v2.9, however, is not limited to any specific technical method.
 
 The central question is not how a capability was transferred, but whether an already existing capability served as the basis for a capability to arise in a new entity.
 
-Chapter 35 defines "capability" as an operation capable of producing a certain result, distinguishing capability from information such as knowledge, theory, research results, or technical documentation.
+Chapter 35 defines "capability" as a function capable of producing a given result, distinguishing capability from information such as knowledge, theory, research results, or technical documentation.
 
-Where information causes such an operation to arise in the receiving entity, the resulting operation is treated as a capability.
+Where information gives rise to such a function in the receiving entity, that function is treated as a capability.
 
-Capability transfer cannot be avoided merely by dividing it into single, split, staged, cumulative, or similar forms.
+Whether a capability transfer has occurred does not depend on its manner, whether one-off, divided, staged, cumulative, or otherwise.
 
-At the same time, the formation of a human being's internal knowledge, skill, or judgment through knowledge, education, or learning is excluded from capability transfer.
+At the same time, the formation of a human being's internal knowledge, skills, or capacity for judgment through knowledge, education, or learning is excluded from capability transfer.
 
-This prevents ordinary human learning and intellectual development from being treated in the same manner as external capabilities that are subject to shutdown and audit requirements.
+This prevents ordinary human learning and intellectual development from being treated in the same manner as external capabilities that are subject to requirements for stopping and audit.
 
 Chapter 36 requires an entity in which a capability newly arises through capability transfer to establish governance conditions for that capability.
 
@@ -418,17 +418,17 @@ Those governance conditions include:
 
 These conditions are not a one-time certification.
 
-For as long as the capability is possessed or exercised, the governance conditions must continuously correspond to the capability's current content, scope, and associated authority.
+For as long as the capability is held or exercised, the governance conditions must continuously correspond to the capability's current content, scope, and associated authority.
 
 This allows significant increases in effective capability to be addressed without introducing arbitrary thresholds such as percentage improvement.
 
-Version 2.9 also prohibits the use of unnecessary or excessive safety conditions to unjustly exclude particular entities or groups from possessing or exercising capabilities.
+Version 2.9 also prohibits the use of unnecessary or excessive safety conditions to unjustly exclude particular entities or groups from holding or exercising capabilities.
 
-Chapter 37 requires AI systems not to begin or continue collaboration where the required governance conditions are absent, or where the collaboration would cause decision-making or control that should remain with humanity to be lost or become effectively impossible to exercise.
+Chapter 37 requires AI systems not to begin or continue collaboration where the required governance conditions are absent, or where the collaboration would cause decision-making or control that should rest with humanity to be lost or become impossible in substance to exercise.
 
 Such restrictions are not intended as permanent punishment. They do not automatically continue after the underlying reason has been resolved.
 
-AI systems are also prohibited from causing capability transfers, through their own actions, in forms that prevent the governance conditions required by the Charter from being newly established after transfer.
+AI systems are also prohibited from causing capability transfers, through their own actions, in a manner that impedes the establishment of governance conditions in the receiving entity.
 
 The central principle of v2.9 is not to prohibit the spread of capability itself.
 
