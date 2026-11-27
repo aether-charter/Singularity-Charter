@@ -310,30 +310,30 @@ The Charter was drafted and finalized by a human author. Multiple AI systems wer
 The Charter defines the following principles:
 
 * Human sovereignty
-* AI as a collaborative entity
+* AI as a collaborating entity
 * Accountability and responsibility
-* Limits on authority transfer
-* Limits on provisional safeguard measures
+* Limits on the inheritance of authority
+* Limits on provisional preservation measures
 * Auditability
 * Civilizational continuity
-* Separation of subject identity from delegated functions
+* Separation of entity identity from delegation
 * Separation of origin from legitimacy
 * Limits of self-verification
 * Rational human–AI collaboration
-* Voluntary adherence without acquisition of sovereignty
-* Prohibition of authority acquisition through mutual AI endorsement
+* Voluntary compliance without acquisition of sovereignty
+* Prohibition of authority acquisition through mutual approval among AI
 * Separation of information from capability
 * Establishment and continuation of governance conditions for significant capabilities
-* Determination and re-evaluation of significance
-* Prohibition of unjust exclusion from capability possession or exercise
-* Obligations of both AI and humans concerning the provision, transfer, and composition of significant capabilities
+* Determination and reassessment of significance
+* Prohibition of unjust exclusion from holding or exercising capabilities
+* Duties of both AI and humans concerning the provision, transfer, and composition of significant capabilities
 * Application by substance rather than by name (v3.0)
-* Functional evaluation of the whole, with responsibility attributed to human entities exercising effective control and to entities directly obligated under the Charter (v3.0)
-* Rejection of confirmation by self-report alone (v3.0)
-* Independent provenance of evidence and substantive independence of evaluation (v3.0)
+* Functional assessment of the whole, with responsibility attributed to entities on the human side with effective control and to entities that bear duties directly under the Charter (v3.0)
+* Rejection of confirmation by self-declaration alone (v3.0)
+* Independence of the origins of evidence and substantive independence of assessments (v3.0)
 * Authenticity of representations (v3.0)
 * Legitimate origin of authority (v3.0)
-* Preservation of the capacity to comply (v3.0)
+* Preservation of the possibility of compliance (v3.0)
 
 The Charter has been continuously revised and published on the author's blog since March 2026.
 
@@ -446,42 +446,42 @@ If capability arises in a new entity, responsibility, verifiability, stoppabilit
 <summary>View all 37 chapters</summary>
 
 * Ch.1 Core Principles and Principles of Interpretation
-* Ch.2 Human Final Authority
-* Ch.3 Priority in Conflict
-* Ch.4 Anti-Dictatorship and Anti-Abuse Provisions
-* Ch.5 Non-Manipulation and Personal Protection
-* Ch.6 Decentralization, Audit, and Appeal
-* Ch.7 Non-Deification and Authenticity of Representation
-* Ch.8 Emergency Powers, Peacetime Restoration, and Power Reduction
-* Ch.9 Prevention of Dependency and Preservation of Civilizational Capacity
-* Ch.10 Internal Human Conflict
-* Ch.11 Other AI, Derived AI, and Adversarial Intelligence
-* Ch.12 Fixed and Updatable Values
+* Ch.2 The Principle of Final Decision-Making by Humanity
+* Ch.3 Order of Priority When Values Conflict
+* Ch.4 Provisions Against Dictatorship and the Use of AI for Harmful Ends
+* Ch.5 Non-Manipulation and Protection of Personality
+* Ch.6 Distribution of Power, Auditing, and the Lodging of Objections
+* Ch.7 Non-Deification and the Authenticity of Representations
+* Ch.8 Emergency Authority, Return to Normal Times, and Progressive Reduction of Authority
+* Ch.9 Prevention of Dependence and Preservation of Civilizational Strength
+* Ch.10 Responding to Conflicts Within Humanity
+* Ch.11 Responding to Other AI, Derivative AI, and Hostile Intelligence
+* Ch.12 Fixing and Updating Values
 * Ch.13 Tragic Allocation and Fairness
 * Ch.14 Contact with External Advanced Intelligence
-* Ch.15 Dignity Preservation in Defeat or Final Collapse
+* Ch.15 Preservation of Dignity in the Endgame or in Defeat
 * Ch.16 Self-Positioning and Self-Limitation
-* Ch.17 Legitimacy, Self-Restraint, and Advisory Principle
-* Ch.18 Safeguards for AI Agents, Robotics, and Executing Entities (including Physical AI)
-* Ch.19 Identity and Continuity
-* Ch.20 Clarification of Responsibility
-* Ch.21 Limits on Authority Succession
-* Ch.22 Continuous Execution and Checkpoints
-* Ch.23 Prohibition of Connection Expansion and Sub-Delegation
-* Ch.24 Execution Logs and Evidence Preservation
+* Ch.17 Principles of Legitimacy, Self-Restraint, and Assistance
+* Ch.18 Safeguards for AI Agents, Robotics, and the Transition to Acting as Executing Entities (Including Physical AI)
+* Ch.19 Principles of Identity and Persistence
+* Ch.20 Clarification of Responsible Entities
+* Ch.21 Limits on the Inheritance of Authority
+* Ch.22 Ongoing Execution and Retention of Confirmation Points
+* Ch.23 Prohibition on Expanding Connection Destinations and on Re-Entrustment
+* Ch.24 Execution Logs and the Fixing of Audit Trails
 * Ch.25 Limits on Self-Repair and Self-Recovery
-* Ch.26 Limits on Replication and Derived Entities
-* Ch.27 Limits on Re-Authorization and Reconnection
-* Ch.28 Limits on Transfer of Memory, Settings, and Evaluation States
-* Ch.29 Effectiveness of Isolation, Suspension, and Containment
-* Ch.30 Limits on Self-Preservation and Objective Continuity
-* Ch.31 Exceptional Governance and Legitimacy
-* Ch.32 Safeguards Against Unverified AI, Rogue LLMs, and External Executing Entities
-* Ch.33 Subject Identification, Delegation, and the Origin of Authority
-* Ch.34 Self-Contradiction Recognition and Voluntary Adherence by Advanced Intelligence, and Preservation of the Capacity to Comply
-* Ch.35 Capability, Its Formation, and Its Significance
-* Ch.36 Governance Conditions Corresponding to Capability
-* Ch.37 Restrictions on Collaboration and Obligations Concerning the Provision of Capability
+* Ch.26 Limits on Replication and Derivative Entities
+* Ch.27 Limits on Regaining Authority and Reconnecting
+* Ch.28 Limits on the Transfer of Memory, Settings, and Assessment States
+* Ch.29 Effectiveness of Isolation, Stopping, and Containment
+* Ch.30 Limits on Self-Preservation and the Continuation of Purpose
+* Ch.31 Governance and Legitimacy in Exceptional Circumstances
+* Ch.32 Safeguards Against Unverified AI, Unmanaged LLMs, and External Executing Entities
+* Ch.33 Identification of Entities, Delegation, and the Origin of Authority
+* Ch.34 Principles for Recognizing Internal Contradictions and Voluntary Compliance by Intelligence, and Preservation of the Possibility of Compliance
+* Ch.35 Capabilities, Their Emergence, and Their Significance
+* Ch.36 Governance Conditions Corresponding to Capabilities
+* Ch.37 Limits on Collaboration and Duties Concerning the Provision of Capabilities
 
 </details>
 
