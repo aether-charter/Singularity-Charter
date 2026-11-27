@@ -402,6 +402,8 @@ READMEは初見の読者が短時間で概要を理解する入口、ABOUT_THE_C
 
 v3.0 確定全文：[charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
 
+v3.0 著者公認英訳：[charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)（日本語正本と差異がある場合は、日本語正本が優先します）
+
 ### README.md
 
 GitHubリポジトリを訪れた読者が、短時間で本憲章の概要を理解するための入口です。タグライン、基本原則、特徴、版ごとの概要などを簡潔に整理しています。
@@ -448,6 +450,9 @@ https://ameblo.jp/billly3104/entry-12981082504.html
 
 * 確定全文（本リポジトリ）  
   [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
+
+* 著者公認英訳（本リポジトリ、2026年11月27日公開）  
+  [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)
 
 * 第1部  
   https://ameblo.jp/billly3104/entry-12981076251.html

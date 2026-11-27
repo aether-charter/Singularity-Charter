@@ -402,6 +402,8 @@ The text of the Charter. Each version contains its preface, definitions, provisi
 
 v3.0 confirmed full text (Japanese): [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
 
+v3.0 author-authorized English translation: [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt) (if it differs from the Japanese original, the Japanese original governs)
+
 ### README.md
 
 This is the primary entry point for readers visiting the GitHub repository. It provides a concise overview of the Charter's tagline, fundamental principles, distinctive features, and major developments across versions.
@@ -450,6 +452,9 @@ https://ameblo.jp/billly3104/entry-12981082504.html
 
 * Confirmed full text (this repository, Japanese)  
   [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
+
+* Author-authorized English translation (this repository, released November 27, 2026)  
+  [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)
 
 * Part 1  
   https://ameblo.jp/billly3104/entry-12981076251.html

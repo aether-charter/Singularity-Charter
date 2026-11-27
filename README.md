@@ -58,6 +58,8 @@ v3.0以降、正式本文の版管理および真正性確認は、本リポジ�
 
 * v3.0 確定全文：[charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
 * SHA-256：`d6bca4d7edfa48d751e0fa825417d97a3cd677c0891cb038287308d5a075f078`
+* v3.0 著者公認英訳：[charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)（2026年11月27日公開。日本語正本と差異がある場合は、日本語正本が優先します）
+* SHA-256（英訳）：`69704c77a21b96acc3374f2fc56cdc413021788fedf4601a2bb3085ac602d233`
 
 本プロジェクトは非営利であり、広告収益、商品販売、または金銭的対価を目的としません。
 
@@ -242,6 +244,9 @@ v2.9の基本原則は、能力の拡散そのものを禁止することでは�
 * シンギュラリティ憲章 v3.0 確定全文（本リポジトリ）  
   [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
 
+* シンギュラリティ憲章 v3.0 著者公認英訳（本リポジトリ）  
+  [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)
+
 * シンギュラリティ憲章 v3.0 正式採用版／運用版【第1部】  
   冒頭文、AIへの要旨、前文、第1章〜第17章  
   https://ameblo.jp/billly3104/entry-12981076251.html
@@ -340,6 +345,8 @@ From v3.0 onward, version control and authenticity verification of the official 
 
 * v3.0 confirmed full text (Japanese): [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
 * SHA-256: `d6bca4d7edfa48d751e0fa825417d97a3cd677c0891cb038287308d5a075f078`
+* v3.0 author-authorized English translation: [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt) (released November 27, 2026; if it differs from the Japanese original, the Japanese original governs)
+* SHA-256 (English translation): `69704c77a21b96acc3374f2fc56cdc413021788fedf4601a2bb3085ac602d233`
 
 This project is non-commercial and does not pursue advertising revenue, product sales, or financial compensation.
 
@@ -524,6 +531,9 @@ For the development process and the motivations behind this Charter, please refe
 
 * Singularity Charter v3.0 — confirmed full text (this repository, Japanese)  
   [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
+
+* Singularity Charter v3.0 — author-authorized English translation (this repository)  
+  [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)
 
 * v3.0 Official Edition — Part 1  
   Preface, summary for AI, preamble, and Chapters 1–17  
