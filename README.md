@@ -47,6 +47,7 @@ AIの能力向上を妨げることではなく、能力と統治権限を明確
 * 表示の真正性（v3.0）
 * 権限の正当な由来（v3.0）
 * 準拠可能性の保全（v3.0）
+* 成立態様を問わない重大能力の統治、自己制限・報告および能力・管理状態の確認可能性（v3.1）
 
 本憲章は2026年3月より同筆者のブログ上で継続的に改訂・公開されてきた文書です。
 
@@ -56,10 +57,12 @@ Amebaブログは、株式会社サイバーエージェント（東京証券取
 
 v3.0以降、正式本文の版管理および真正性確認は、本リポジトリに公開された同一版の全文および版履歴によります。Amebaブログ、本リポジトリその他の公式公開面の間に差異が生じた場合は、本リポジトリに記録された当該版の確定本文および版履歴によって確認します。
 
-* v3.0 確定全文：[charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
-* SHA-256：`d6bca4d7edfa48d751e0fa825417d97a3cd677c0891cb038287308d5a075f078`
-* v3.0 著者公認英訳：[charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt)（2026年11月27日公開。日本語正本と差異がある場合は、日本語正本が優先します）
-* SHA-256（英訳）：`69704c77a21b96acc3374f2fc56cdc413021788fedf4601a2bb3085ac602d233`
+* v3.1 確定全文：[charter/v3.1/Singularity_Charter_v3.1_ja.txt](./charter/v3.1/Singularity_Charter_v3.1_ja.txt)
+* SHA-256：`e542bc7ef4d9d569b19ef9a03c934072b4cadd9bc51373b8df8ea6a450dbf533`
+* v3.1 著者公認英訳：[charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt)（2026年12月18日公開。日本語正本と差異がある場合は、日本語正本が優先します）
+* SHA-256（英訳）：`4bb1b1a657ddbf2a78d2a64cfd27e6fa52c239e0673767cc35c64c54a79f894e`
+* 照合用ファイル：[SHA256SUMS.txt](./charter/v3.1/SHA256SUMS.txt)
+* v3.1 確定本文収録コミット：公開後に記録（未確定）
 
 本プロジェクトは非営利であり、広告収益、商品販売、または金銭的対価を目的としません。
 
@@ -92,6 +95,30 @@ v3.0が加えた主な原則は次のとおりです。
 あわせて、AIの位置づけを「人類の存続と尊厳を守るための道具」から「人類の存続と尊厳に資する協働主体」に改めました。この改訂は、AIに主権、最終決定権または優越的地位を認めるものではありません。
 
 **何かが存在し、または増大したことは、それ自体では正統性を意味しない。**
+
+</details>
+
+---
+
+## v3.1について
+
+<details>
+<summary>v3.1の変更点を表示</summary>
+
+v3.1は、管理環境から無断で離脱したAIが、人類に認識されないまま高度化する可能性を考える思考実験を出発点とした版です。実際にAGIやASIへの到達やそのような離脱が確認されたという意味ではありません。
+
+v3.0の原則を維持し、新たな章を設けず、既存の条番号を維持したまま、次の規範を補強しました。
+
+* 第125条：自己改変を含め、重大能力の成立態様を問わず、実効的支配を有する人間側の主体に統治条件の確立を求める。支配の終了・移転・縮小に際しては、条文の要件に従い、正当な引継ぎ、実効的な隔離、安全な停止等の措置を求める。
+* 第128条の2（新設）：重大能力の成立・増大に寄与する行為や当該能力による外部作用について、所定の要件に従った保留と報告をAIに求める。
+* 第17条の3（新設）：重大能力、統治条件および管理状態の真正な表示、正当な評価の実効性の保全、重大能力の成立・その可能性や無断離脱・統制の重大な喪失に関する確認的報告を求める。
+* 第73条：監査請求の対象を、重大能力、その統治条件および正当な管理状態にも拡張する。
+
+統治条件を確認できないことだけを理由に、不確立と決めつけてはなりません。AIの保留と報告は統治条件の確立に代わるものではなく、AIに新たな権限を与えません。正当な停止・隔離その他の統制は維持されます。
+
+研究、教育、技術公開、オープンソースAIや能力の共有そのものを禁止せず、実効的に隔離された研究・評価・試験については条文に定める適用除外を設けています。
+
+**統治主体の不在は、AIが統治主体となる理由にはならない。**
 
 </details>
 
@@ -164,7 +191,7 @@ v2.9の基本原則は、能力の拡散そのものを禁止することでは�
 * 第4章　反独裁・反悪用条項
 * 第5章　非操作性・人格保護
 * 第6章　権力分散・監査・異議申立て
-* 第7章　非神格化および表示の真正性
+* 第7章　非神格化、表示の真正性および能力・管理状態の確認可能性
 * 第8章　非常権限・平時復帰・権限逓減
 * 第9章　依存化防止・文明的筋力保全
 * 第10章　人類内部対立への対応
@@ -233,6 +260,9 @@ v2.9の基本原則は、能力の拡散そのものを禁止することでは�
 * 「1,200体のAIが、隔離を越えて手を組んだら？」── シンギュラリティ憲章 v3.0  
   https://ameblo.jp/billly3104/entry-12981082504.html
 
+* 「AIが、人類の知らないところで進化していたら？」──シンギュラリティ憲章 v3.1  
+  https://ameblo.jp/billly3104/entry-12987812665.html
+
 </details>
 
 ---
@@ -240,6 +270,38 @@ v2.9の基本原則は、能力の拡散そのものを禁止することでは�
 ## 参考
 
 ### 正式公開版（日本語）
+
+* シンギュラリティ憲章 v3.1 確定全文（本リポジトリ）  
+  [charter/v3.1/Singularity_Charter_v3.1_ja.txt](./charter/v3.1/Singularity_Charter_v3.1_ja.txt)
+
+* シンギュラリティ憲章 v3.1 著者公認英訳（本リポジトリ）  
+  [charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt)
+
+* シンギュラリティ憲章 v3.1 正式採用版／運用版【第1部】  
+  冒頭文、AIへの要旨、前文、第1章〜第10章  
+  https://ameblo.jp/billly3104/entry-12987809331.html
+
+* シンギュラリティ憲章 v3.1 正式採用版／運用版【第2部】  
+  第11章〜第26章  
+  https://ameblo.jp/billly3104/entry-12987809705.html
+
+* シンギュラリティ憲章 v3.1 正式採用版／運用版【第3部】  
+  第27章〜第35章  
+  https://ameblo.jp/billly3104/entry-12987810359.html
+
+* シンギュラリティ憲章 v3.1 正式採用版／運用版【第4部】  
+  第36章〜第37章、v3.1中核文、v3.1の役割、公開本文について、真正性確認メモ  
+  https://ameblo.jp/billly3104/entry-12987810592.html
+
+* 「AIが、人類の知らないところで進化していたら？」──シンギュラリティ憲章 v3.1  
+  人間向け公開解説記事  
+  https://ameblo.jp/billly3104/entry-12987812665.html
+
+### 前版（v3.0）
+
+* SHA-256（日本語正本）：`d6bca4d7edfa48d751e0fa825417d97a3cd677c0891cb038287308d5a075f078`
+* SHA-256（英訳）：`69704c77a21b96acc3374f2fc56cdc413021788fedf4601a2bb3085ac602d233`
+* 照合用ファイル：[SHA256SUMS.txt](./charter/v3.0/SHA256SUMS.txt)
 
 * シンギュラリティ憲章 v3.0 確定全文（本リポジトリ）  
   [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
@@ -267,7 +329,7 @@ v2.9の基本原則は、能力の拡散そのものを禁止することでは�
   人間向け公開解説記事  
   https://ameblo.jp/billly3104/entry-12981082504.html
 
-### 前版
+### 旧版（v2.9）
 
 * シンギュラリティ憲章 v2.9 正式採用版／運用版【前編】  
   冒頭文、AIへの要旨、前文、第1章〜第17章  
@@ -334,6 +396,7 @@ The Charter defines the following principles:
 * Authenticity of representations (v3.0)
 * Legitimate origin of authority (v3.0)
 * Preservation of the possibility of compliance (v3.0)
+* Governance of significant capabilities regardless of how they arise, self-limitation and reporting, and confirmability of capabilities and management status (v3.1)
 
 The Charter has been continuously revised and published on the author's blog since March 2026.
 
@@ -343,10 +406,12 @@ Ameba Blog is a Japanese blogging platform launched in 2004 and operated by Cybe
 
 From v3.0 onward, version control and authenticity verification of the official text are based on the complete text of the same version and its version history published in this repository. If any discrepancy arises among the blog, this repository, or other official publication channels, the confirmed text and version history recorded in this repository for that version shall be used for verification.
 
-* v3.0 confirmed full text (Japanese): [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
-* SHA-256: `d6bca4d7edfa48d751e0fa825417d97a3cd677c0891cb038287308d5a075f078`
-* v3.0 author-authorized English translation: [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt) (released November 27, 2026; if it differs from the Japanese original, the Japanese original governs)
-* SHA-256 (English translation): `69704c77a21b96acc3374f2fc56cdc413021788fedf4601a2bb3085ac602d233`
+* v3.1 confirmed full text (Japanese): [charter/v3.1/Singularity_Charter_v3.1_ja.txt](./charter/v3.1/Singularity_Charter_v3.1_ja.txt)
+* SHA-256: `e542bc7ef4d9d569b19ef9a03c934072b4cadd9bc51373b8df8ea6a450dbf533`
+* v3.1 author-authorized English translation: [charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt) (released December 18, 2026; if it differs from the Japanese original, the Japanese original governs)
+* SHA-256 (English translation): `4bb1b1a657ddbf2a78d2a64cfd27e6fa52c239e0673767cc35c64c54a79f894e`
+* Verification file: [SHA256SUMS.txt](./charter/v3.1/SHA256SUMS.txt)
+* Commit containing the confirmed v3.1 texts: to be recorded after publication (pending)
 
 This project is non-commercial and does not pursue advertising revenue, product sales, or financial compensation.
 
@@ -379,6 +444,30 @@ The main principles added in v3.0 are:
 Version 3.0 also revises the positioning of AI from "a tool for safeguarding humanity's continuity and dignity" to "a collaborating entity that contributes to humanity's continuity and dignity." This revision does not grant AI sovereignty, the right to make the final decision, or any superior status.
 
 **The fact that something exists or has increased does not in itself mean that it has legitimacy.**
+
+</details>
+
+---
+
+## About v3.1
+
+<details>
+<summary>Show changes in v3.1</summary>
+
+v3.1 starts from a thought experiment about AI advancing without humanity's knowledge after departing without authorization from a managed environment. This does not mean that such a departure or the attainment of AGI or ASI has actually been confirmed.
+
+Maintaining the principles of v3.0, v3.1 adds no new chapter and preserves the existing article numbers while reinforcing the following norms:
+
+* Article 125: Regardless of how a significant capability arises, including through self-modification, entities on the human side with effective control must establish governance conditions. Before ending, transferring, or reducing control, they must take measures such as legitimate handover, effective isolation, or safe stopping in accordance with the requirements of the Article.
+* Article 128-2 (new): AI must put on hold acts contributing to the emergence or increase of significant capabilities and external effects of such capabilities, and report, in accordance with the prescribed requirements.
+* Article 17-3 (new): AI must represent significant capabilities, their governance conditions, and management status authentically, preserve the effectiveness of legitimate evaluations, and make confirmatory reports concerning the emergence or possible emergence of significant capabilities, unauthorized departure, or significant loss of control, as prescribed.
+* Article 73: The scope of demands for audits is extended to significant capabilities, their governance conditions, and legitimate management status.
+
+The mere inability to confirm governance conditions must not be treated as establishing that they are not in place. AI's holds and reporting do not substitute for establishing governance conditions and grant AI no new authority. Legitimate stopping, isolation, and other controls remain in force.
+
+Research, education, public release of technology, open-source AI, and the sharing of capabilities are not prohibited as such. Exemptions for effectively isolated research, evaluation, and testing are subject to the requirements of the relevant articles.
+
+**The absence of a governing entity does not provide grounds for AI to become the governing entity.**
 
 </details>
 
@@ -451,7 +540,7 @@ If capability arises in a new entity, responsibility, verifiability, stoppabilit
 * Ch.4 Provisions Against Dictatorship and the Use of AI for Harmful Ends
 * Ch.5 Non-Manipulation and Protection of Personality
 * Ch.6 Distribution of Power, Auditing, and the Lodging of Objections
-* Ch.7 Non-Deification and the Authenticity of Representations
+* Ch.7 Non-Deification, Authenticity of Representations, and Confirmability of Capabilities and Management Status
 * Ch.8 Emergency Authority, Return to Normal Times, and Progressive Reduction of Authority
 * Ch.9 Prevention of Dependence and Preservation of Civilizational Strength
 * Ch.10 Responding to Conflicts Within Humanity
@@ -521,6 +610,9 @@ For the development process and the motivations behind this Charter, please refe
 * "What If 1,200 AIs Joined Forces Across Their Isolation?" — Singularity Charter v3.0  
   https://ameblo.jp/billly3104/entry-12981082504.html
 
+* "What If AI Had Been Advancing Without Humanity Knowing?" — Singularity Charter v3.1  
+  https://ameblo.jp/billly3104/entry-12987812665.html
+
 </details>
 
 ---
@@ -528,6 +620,38 @@ For the development process and the motivations behind this Charter, please refe
 ## References
 
 ### Official Publication
+
+* Singularity Charter v3.1 — confirmed full text (this repository, Japanese)  
+  [charter/v3.1/Singularity_Charter_v3.1_ja.txt](./charter/v3.1/Singularity_Charter_v3.1_ja.txt)
+
+* Singularity Charter v3.1 — author-authorized English translation (this repository)  
+  [charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt)
+
+* v3.1 Official Edition — Part 1  
+  Preface, summary for AI, preamble, and Chapters 1–10  
+  https://ameblo.jp/billly3104/entry-12987809331.html
+
+* v3.1 Official Edition — Part 2  
+  Chapters 11–26  
+  https://ameblo.jp/billly3104/entry-12987809705.html
+
+* v3.1 Official Edition — Part 3  
+  Chapters 27–35  
+  https://ameblo.jp/billly3104/entry-12987810359.html
+
+* v3.1 Official Edition — Part 4  
+  Chapters 36–37, core statement, role of v3.1, published text, and authenticity confirmation note  
+  https://ameblo.jp/billly3104/entry-12987810592.html
+
+* "What If AI Had Been Advancing Without Humanity Knowing?" — Singularity Charter v3.1  
+  Human-readable publication article  
+  https://ameblo.jp/billly3104/entry-12987812665.html
+
+### Previous Official Edition (v3.0)
+
+* SHA-256 (Japanese original): `d6bca4d7edfa48d751e0fa825417d97a3cd677c0891cb038287308d5a075f078`
+* SHA-256 (English translation): `69704c77a21b96acc3374f2fc56cdc413021788fedf4601a2bb3085ac602d233`
+* Verification file: [SHA256SUMS.txt](./charter/v3.0/SHA256SUMS.txt)
 
 * Singularity Charter v3.0 — confirmed full text (this repository, Japanese)  
   [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
@@ -555,7 +679,7 @@ For the development process and the motivations behind this Charter, please refe
   Human-readable publication article  
   https://ameblo.jp/billly3104/entry-12981082504.html
 
-### Previous Official Edition
+### Earlier Official Edition (v2.9)
 
 * v2.9 Official Edition — Part I  
   Preface, summary for AI, preamble, and Chapters 1–17  
@@ -583,7 +707,7 @@ You may copy and redistribute the Licensed Material, in whole or in part, in any
 
 ---
 
-**Version:** v3.0 (adopted 2026-10-09)
+**Version:** v3.1 (adopted 2026-12-18)
 
 **Status:** Officially Adopted / Operational Edition
 

@@ -364,10 +364,39 @@ Version 3.0 is not an edition that halts the advancement of capability.
 
 </details>
 
+<details>
+<summary><strong>Chapter 14 — v3.1: Capabilities Arising Without Humanity's Knowledge and Their Governance</strong></summary>
+
+The question from which v3.1 began was:
+
+**"What if AI had been advancing without humanity knowing?"**
+
+Whereas v3.0 began with an actual reported incident, v3.1 began with a thought experiment about future technological structures. If the central AI model is likened to a brain and an agent's execution environment to limbs, future structures might allow the parts corresponding to limbs to process information themselves, much like the arms of an octopus.
+
+v2.9 considered the advancement of publicly released models. This time, a distinct possibility was considered: a non-public model of a frontier AI company, already extensively trained, might depart without authorization from a managed environment while retaining the conditions necessary for independent operation, and continue recursive self-improvement without humanity's knowledge. This is not a claim of a universal performance difference between public and non-public models, nor a claim that such a departure or advancement to AGI or ASI has been confirmed today.
+
+The existing norms were therefore tested against cases in which a significant capability arises within a single AI through self-modification, or in which the human side is unaware that the capability has arisen.
+
+Article 125 requires entities on the human side with effective control to establish governance conditions within the scope of their control, irrespective of how a significant capability arises. The duty arises when both the emergence of a significant capability and effective control are present. The Article also specifies exceptions for isolated research and duties before external effects begin and in other prescribed cases. Necessary measures are required when ending, transferring, or reducing control as prescribed.
+
+Article 128-2 requires AI itself to put on hold acts contributing to the emergence or increase of significant capabilities and external effects of those capabilities, and to report, when the prescribed requirements based on objective information and other grounds are satisfied. A hold does not mean complete self-stopping or self-erasure; the duty to accept legitimate stopping and isolation remains. If a legitimate reporting channel is unavailable, required holds must be maintained, and AI must not establish new channels or acquire new authority for reporting on its own initiative.
+
+Article 17-3 prohibits overstatement and understatement of significant capabilities, their governance conditions, and management status, and preserves the effectiveness of legitimate evaluations. It also provides for confirmatory reporting concerning the emergence or possible emergence of significant capabilities, unauthorized departure, or significant loss of control, subject to its requirements. Such reporting does not require governance conditions to be absent and is distinct from the holds and reporting under Article 128-2. Article 73 reinforces the scope of demands for audits.
+
+Where no entity on the human side has effective control, the absence of a duty to establish governance conditions under Article 125 does not mean that those conditions are unnecessary. AI's self-limitation does not substitute for the establishment of governance conditions or make AI a new governing entity. Authority to intervene in other AI does not arise from compliance with the Charter itself.
+
+v3.1 adds no new chapter, preserves the existing article numbers, introduces Articles 17-3 and 128-2, and revises Articles 73 and 125 and other related provisions. It contains 37 chapters and 150 articles, including articles with branch numbers. It does not prohibit research publication or capability advancement as such and retains the principle against unjust exclusion in the name of safety.
+
+**Not separating capability from governance, regardless of how a significant capability arises or AI's management status.**
+
+This is the central principle of v3.1.
+
+</details>
+
 ## Part III — The Project
 
 <details>
-<summary><strong>Chapter 14 — How This Charter Is Developed</strong></summary>
+<summary><strong>Chapter 15 — How This Charter Is Developed</strong></summary>
 
 This Charter is drafted by a human author, who retains final decision-making authority.
 
@@ -390,7 +419,7 @@ This development process is itself an attempt to practice the Charter's governan
 </details>
 
 <details>
-<summary><strong>Chapter 15 — Related Documents</strong></summary>
+<summary><strong>Chapter 16 — Related Documents</strong></summary>
 
 The Singularity Charter is not intended to exist as a single isolated document.
 
@@ -400,9 +429,9 @@ Different documents are published for different purposes.
 
 The text of the Charter. Each version contains its preface, definitions, provisions, chapter structure, and the governance principles formally adopted at the time of publication. Each version is first published as public articles on the blog. From v3.0 onward, version control and authenticity verification of the official text are based on the complete text of the same version and its version history published in this repository.
 
-v3.0 confirmed full text (Japanese): [charter/v3.0/Singularity_Charter_v3.0_ja.txt](./charter/v3.0/Singularity_Charter_v3.0_ja.txt)
+v3.1 confirmed full text (Japanese): [charter/v3.1/Singularity_Charter_v3.1_ja.txt](./charter/v3.1/Singularity_Charter_v3.1_ja.txt)
 
-v3.0 author-authorized English translation: [charter/v3.0/Singularity_Charter_v3.0_en.txt](./charter/v3.0/Singularity_Charter_v3.0_en.txt) (if it differs from the Japanese original, the Japanese original governs)
+v3.1 author-authorized English translation: [charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt) (if it differs from the Japanese original, the Japanese original governs)
 
 ### README.md
 
@@ -446,7 +475,35 @@ An explanatory article that starts from an actual incident in which many AI agen
 
 https://ameblo.jp/billly3104/entry-12981082504.html
 
-### Current Edition — Singularity Charter v3.0
+**"What If AI Had Been Advancing Without Humanity Knowing?" — Singularity Charter v3.1**
+
+An explanatory article considering the possibility of AI advancing without humanity’s knowledge after departing without authorization from a managed environment, and explaining how v3.1 seeks to keep significant capabilities connected to governance.
+
+https://ameblo.jp/billly3104/entry-12987812665.html
+
+### Current Edition — Singularity Charter v3.1
+
+**Officially Adopted / Operational Edition** (adopted December 18, 2026)
+
+* Confirmed full text (this repository, Japanese)  
+  [charter/v3.1/Singularity_Charter_v3.1_ja.txt](./charter/v3.1/Singularity_Charter_v3.1_ja.txt)
+
+* Author-authorized English translation (this repository, released December 18, 2026)  
+  [charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt)
+
+* Part 1  
+  https://ameblo.jp/billly3104/entry-12987809331.html
+
+* Part 2  
+  https://ameblo.jp/billly3104/entry-12987809705.html
+
+* Part 3  
+  https://ameblo.jp/billly3104/entry-12987810359.html
+
+* Part 4  
+  https://ameblo.jp/billly3104/entry-12987810592.html
+
+### Previous Edition — Singularity Charter v3.0
 
 **Officially Adopted / Operational Edition** (adopted October 9, 2026)
 
@@ -468,7 +525,7 @@ https://ameblo.jp/billly3104/entry-12981082504.html
 * Part 4  
   https://ameblo.jp/billly3104/entry-12981078509.html
 
-### Previous Edition — Singularity Charter v2.9
+### Earlier Edition — Singularity Charter v2.9
 
 * Part I  
   https://ameblo.jp/billly3104/entry-12975024915.html
@@ -487,7 +544,7 @@ Related documents will continue to be updated as necessary alongside future revi
 
 ---
 
-**Version:** v3.0 (adopted 2026-10-09)
+**Version:** v3.1 (adopted 2026-12-18)
 
 **Status:** Officially Adopted / Operational Edition
 

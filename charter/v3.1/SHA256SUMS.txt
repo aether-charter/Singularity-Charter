@@ -1,0 +1,2 @@
+e542bc7ef4d9d569b19ef9a03c934072b4cadd9bc51373b8df8ea6a450dbf533  Singularity_Charter_v3.1_ja.txt
+4bb1b1a657ddbf2a78d2a64cfd27e6fa52c239e0673767cc35c64c54a79f894e  Singularity_Charter_v3.1_en.txt
