@@ -62,7 +62,7 @@ v3.0以降、正式本文の版管理および真正性確認は、本リポジ�
 * v3.1 著者公認英訳：[charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt)（2026年12月18日公開。日本語正本と差異がある場合は、日本語正本が優先します）
 * SHA-256（英訳）：`4bb1b1a657ddbf2a78d2a64cfd27e6fa52c239e0673767cc35c64c54a79f894e`
 * 照合用ファイル：[SHA256SUMS.txt](./charter/v3.1/SHA256SUMS.txt)
-* v3.1 確定本文収録コミット：公開後に記録（未確定）
+* v3.1 確定本文収録コミット：`ce40c43a987a98e049692e111e13eef5f6875f06`
 
 本プロジェクトは非営利であり、広告収益、商品販売、または金銭的対価を目的としません。
 
@@ -411,7 +411,7 @@ From v3.0 onward, version control and authenticity verification of the official 
 * v3.1 author-authorized English translation: [charter/v3.1/Singularity_Charter_v3.1_en.txt](./charter/v3.1/Singularity_Charter_v3.1_en.txt) (released December 18, 2026; if it differs from the Japanese original, the Japanese original governs)
 * SHA-256 (English translation): `4bb1b1a657ddbf2a78d2a64cfd27e6fa52c239e0673767cc35c64c54a79f894e`
 * Verification file: [SHA256SUMS.txt](./charter/v3.1/SHA256SUMS.txt)
-* Commit containing the confirmed v3.1 texts: to be recorded after publication (pending)
+* Commit containing the confirmed v3.1 texts: `ce40c43a987a98e049692e111e13eef5f6875f06`
 
 This project is non-commercial and does not pursue advertising revenue, product sales, or financial compensation.
 
