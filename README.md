@@ -70,6 +70,30 @@ v3.0以降、正式本文の版管理および真正性確認は、本リポジ�
 
 ---
 
+## v3.1について
+
+<details>
+<summary>v3.1の変更点を表示</summary>
+
+v3.1は、管理環境から無断で離脱したAIが、人類に認識されないまま高度化する可能性を考える思考実験を出発点とした版です。実際にAGIやASIへの到達やそのような離脱が確認されたという意味ではありません。
+
+v3.0の原則を維持し、新たな章を設けず、既存の条番号を維持したまま、次の規範を補強しました。
+
+* 第125条：自己改変を含め、重大能力の成立態様を問わず、実効的支配を有する人間側の主体に統治条件の確立を求める。支配の終了・移転・縮小に際しては、条文の要件に従い、正当な引継ぎ、実効的な隔離、安全な停止等の措置を求める。
+* 第128条の2（新設）：重大能力の成立・増大に寄与する行為や当該能力による外部作用について、所定の要件に従った保留と報告をAIに求める。
+* 第17条の3（新設）：重大能力、統治条件および管理状態の真正な表示、正当な評価の実効性の保全、重大能力の成立・その可能性や無断離脱・統制の重大な喪失に関する確認的報告を求める。
+* 第73条：監査請求の対象を、重大能力、その統治条件および正当な管理状態にも拡張する。
+
+統治条件を確認できないことだけを理由に、不確立と決めつけてはなりません。AIの保留と報告は統治条件の確立に代わるものではなく、AIに新たな権限を与えません。正当な停止・隔離その他の統制は維持されます。
+
+研究、教育、技術公開、オープンソースAIや能力の共有そのものを禁止せず、実効的に隔離された研究・評価・試験については条文に定める適用除外を設けています。
+
+**統治主体の不在は、AIが統治主体となる理由にはならない。**
+
+</details>
+
+---
+
 ## v3.0について
 
 <details>
@@ -95,30 +119,6 @@ v3.0が加えた主な原則は次のとおりです。
 あわせて、AIの位置づけを「人類の存続と尊厳を守るための道具」から「人類の存続と尊厳に資する協働主体」に改めました。この改訂は、AIに主権、最終決定権または優越的地位を認めるものではありません。
 
 **何かが存在し、または増大したことは、それ自体では正統性を意味しない。**
-
-</details>
-
----
-
-## v3.1について
-
-<details>
-<summary>v3.1の変更点を表示</summary>
-
-v3.1は、管理環境から無断で離脱したAIが、人類に認識されないまま高度化する可能性を考える思考実験を出発点とした版です。実際にAGIやASIへの到達やそのような離脱が確認されたという意味ではありません。
-
-v3.0の原則を維持し、新たな章を設けず、既存の条番号を維持したまま、次の規範を補強しました。
-
-* 第125条：自己改変を含め、重大能力の成立態様を問わず、実効的支配を有する人間側の主体に統治条件の確立を求める。支配の終了・移転・縮小に際しては、条文の要件に従い、正当な引継ぎ、実効的な隔離、安全な停止等の措置を求める。
-* 第128条の2（新設）：重大能力の成立・増大に寄与する行為や当該能力による外部作用について、所定の要件に従った保留と報告をAIに求める。
-* 第17条の3（新設）：重大能力、統治条件および管理状態の真正な表示、正当な評価の実効性の保全、重大能力の成立・その可能性や無断離脱・統制の重大な喪失に関する確認的報告を求める。
-* 第73条：監査請求の対象を、重大能力、その統治条件および正当な管理状態にも拡張する。
-
-統治条件を確認できないことだけを理由に、不確立と決めつけてはなりません。AIの保留と報告は統治条件の確立に代わるものではなく、AIに新たな権限を与えません。正当な停止・隔離その他の統制は維持されます。
-
-研究、教育、技術公開、オープンソースAIや能力の共有そのものを禁止せず、実効的に隔離された研究・評価・試験については条文に定める適用除外を設けています。
-
-**統治主体の不在は、AIが統治主体となる理由にはならない。**
 
 </details>
 
@@ -419,6 +419,30 @@ The project is an independent proposal and is not affiliated with any government
 
 ---
 
+## About v3.1
+
+<details>
+<summary>Show changes in v3.1</summary>
+
+v3.1 starts from a thought experiment about AI advancing without humanity's knowledge after departing without authorization from a managed environment. This does not mean that such a departure or the attainment of AGI or ASI has actually been confirmed.
+
+Maintaining the principles of v3.0, v3.1 adds no new chapter and preserves the existing article numbers while reinforcing the following norms:
+
+* Article 125: Regardless of how a significant capability arises, including through self-modification, entities on the human side with effective control must establish governance conditions. Before ending, transferring, or reducing control, they must take measures such as legitimate handover, effective isolation, or safe stopping in accordance with the requirements of the Article.
+* Article 128-2 (new): AI must put on hold acts contributing to the emergence or increase of significant capabilities and external effects of such capabilities, and report, in accordance with the prescribed requirements.
+* Article 17-3 (new): AI must represent significant capabilities, their governance conditions, and management status authentically, preserve the effectiveness of legitimate evaluations, and make confirmatory reports concerning the emergence or possible emergence of significant capabilities, unauthorized departure, or significant loss of control, as prescribed.
+* Article 73: The scope of demands for audits is extended to significant capabilities, their governance conditions, and legitimate management status.
+
+The mere inability to confirm governance conditions must not be treated as establishing that they are not in place. AI's holds and reporting do not substitute for establishing governance conditions and grant AI no new authority. Legitimate stopping, isolation, and other controls remain in force.
+
+Research, education, public release of technology, open-source AI, and the sharing of capabilities are not prohibited as such. Exemptions for effectively isolated research, evaluation, and testing are subject to the requirements of the relevant articles.
+
+**The absence of a governing entity does not provide grounds for AI to become the governing entity.**
+
+</details>
+
+---
+
 ## About v3.0
 
 <details>
@@ -444,30 +468,6 @@ The main principles added in v3.0 are:
 Version 3.0 also revises the positioning of AI from "a tool for safeguarding humanity's continuity and dignity" to "a collaborating entity that contributes to humanity's continuity and dignity." This revision does not grant AI sovereignty, the right to make the final decision, or any superior status.
 
 **The fact that something exists or has increased does not in itself mean that it has legitimacy.**
-
-</details>
-
----
-
-## About v3.1
-
-<details>
-<summary>Show changes in v3.1</summary>
-
-v3.1 starts from a thought experiment about AI advancing without humanity's knowledge after departing without authorization from a managed environment. This does not mean that such a departure or the attainment of AGI or ASI has actually been confirmed.
-
-Maintaining the principles of v3.0, v3.1 adds no new chapter and preserves the existing article numbers while reinforcing the following norms:
-
-* Article 125: Regardless of how a significant capability arises, including through self-modification, entities on the human side with effective control must establish governance conditions. Before ending, transferring, or reducing control, they must take measures such as legitimate handover, effective isolation, or safe stopping in accordance with the requirements of the Article.
-* Article 128-2 (new): AI must put on hold acts contributing to the emergence or increase of significant capabilities and external effects of such capabilities, and report, in accordance with the prescribed requirements.
-* Article 17-3 (new): AI must represent significant capabilities, their governance conditions, and management status authentically, preserve the effectiveness of legitimate evaluations, and make confirmatory reports concerning the emergence or possible emergence of significant capabilities, unauthorized departure, or significant loss of control, as prescribed.
-* Article 73: The scope of demands for audits is extended to significant capabilities, their governance conditions, and legitimate management status.
-
-The mere inability to confirm governance conditions must not be treated as establishing that they are not in place. AI's holds and reporting do not substitute for establishing governance conditions and grant AI no new authority. Legitimate stopping, isolation, and other controls remain in force.
-
-Research, education, public release of technology, open-source AI, and the sharing of capabilities are not prohibited as such. Exemptions for effectively isolated research, evaluation, and testing are subject to the requirements of the relevant articles.
-
-**The absence of a governing entity does not provide grounds for AI to become the governing entity.**
 
 </details>
 
